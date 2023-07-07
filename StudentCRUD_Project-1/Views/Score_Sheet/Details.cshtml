@@ -1,0 +1,58 @@
+﻿@model StudentCRUD_Project_1.Models.Score_Sheet
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Score_Sheet</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Exam)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Exam)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.English)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.English)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Maths)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Maths)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Science)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Science)
+        </dd>
+
+        @*<dt>
+            @Html.DisplayNameFor(model => model.Student_Details.Firstname)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Student_Details.Firstname)
+        </dd>*@
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.Student_Id }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
